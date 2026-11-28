@@ -18,3 +18,5 @@ View your app in AI Studio: https://ai.studio/apps/9bebb4a6-8f23-41e4-be51-202cd
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+# WasteWise-AI APP
+An AI-Powered web application build using google AI studio
